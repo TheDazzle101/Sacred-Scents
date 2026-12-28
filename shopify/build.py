@@ -225,7 +225,7 @@ PAGES = {
 
 
 def tabs(current):
-    links = "".join(f'<a href="/pages/{h}"{" aria-current=page" if h == current else ""}>{label}</a>' for h, label, _ in TABS)
+    links = "".join(f'<a href="/pages/{h}"{" aria-current=\"page\"" if h == current else ""}>{label}</a>' for h, label, _ in TABS)
     return (f'<div class="ss-tabs"><div class="ss-in"><a class="ss-brand" href="/pages/sacred-scents">{LOGO}Sacred Scents</a>'
             f'<nav aria-label="Sacred Scents">{links}</nav></div></div>')
 
