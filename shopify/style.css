@@ -26,13 +26,8 @@ position:relative;background:var(--ink);color:var(--bone);font:400 17px/1.6 Inte
 .ss.ss .ss-stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);text-align:center;background:var(--ink2)}
 .ss.ss .ss-stats div{padding:28px 12px;font-size:15px;color:var(--dim)}.ss.ss .ss-stats b{display:block;font:400 clamp(34px,5vw,50px)/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);margin-bottom:8px}
 .ss.ss .ss-three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px)}.ss.ss .ss-three li{border-top:1px solid var(--gold);padding-top:20px}.ss.ss .ss-three p{margin-top:10px}
-.ss.ss .ss-tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.ss.ss .ss-tier{display:flex;flex-direction:column;background:var(--ink3);border:1px solid transparent;border-radius:6px;padding:22px}
-.ss.ss .ss-pick{border-color:var(--gold)}
-.ss.ss .ss-tier svg,.ss.ss .ss-tier img{height:104px;width:100%;margin:0 0 18px;object-fit:contain}
 .ss.ss .ss-tag{font-size:14px;color:var(--gold);min-height:22px}
 .ss.ss .ss-price{font:400 42px/1 "Cormorant Garamond",Georgia,serif;color:var(--bone);margin:14px 0 4px}.ss.ss .ss-price small{font:15px Inter,sans-serif;color:var(--dim)}
-.ss.ss .ss-tier li{font-size:15px;color:var(--dim);padding:8px 0;border-top:1px solid rgba(244,239,230,.1)}.ss.ss .ss-tier ul{margin:16px 0 20px;flex:1}
 .ss.ss .ss-terms{margin-top:26px;font-size:15px}
 .ss.ss .ss-line{display:grid;gap:0}.ss.ss .ss-line li{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:clamp(16px,4vw,48px);padding:26px 0;border-top:1px solid var(--line)}
 .ss.ss .ss-line b{font:400 27px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}.ss.ss .ss-line p{margin-top:8px}
@@ -41,10 +36,15 @@ position:relative;background:var(--ink);color:var(--bone);font:400 17px/1.6 Inte
 .ss.ss .ss-photo{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:24px;border:1px dashed var(--lit);border-radius:6px;background:radial-gradient(circle at 50% 40%,rgba(201,166,107,.2),transparent 65%),var(--ink3);color:var(--lit)}
 .ss.ss blockquote{margin:0;padding:0;border:0;font:italic 400 clamp(28px,4vw,46px)/1.25 "Cormorant Garamond",Georgia,serif;color:var(--bone);max-width:34ch}
 .ss.ss .ss-end{text-align:center;background:radial-gradient(circle at 50% 110%,rgba(212,120,58,.28),transparent 60%),var(--ink2)}.ss.ss .ss-end p{margin:14px auto 0}.ss.ss .ss-end .ss-act{justify-content:center}
-@media(max-width:1000px){.ss.ss .ss-tiers{grid-template-columns:1fr 1fr}.ss.ss .ss-tabs .ss-in{display:block}.ss.ss nav{margin:0 -12px}.ss.ss .ss-brand{padding:16px 0 4px}.ss.ss nav a{padding:12px 12px 13px}}
-@media(max-width:700px){.ss.ss .ss-hero .ss-in,.ss.ss .ss-two,.ss.ss .ss-three{grid-template-columns:1fr}.ss.ss .ss-hero svg,.ss.ss .ss-hero img{width:220px}.ss.ss .ss-tier{padding:20px}.ss.ss .ss-line li{grid-template-columns:1fr;gap:6px}}
-@media(max-width:520px){.ss.ss .ss-tiers{grid-template-columns:1fr}.ss.ss .ss-stats div{padding:22px 8px;font-size:14px}}
+@media(max-width:1000px){.ss.ss .ss-tabs .ss-in{display:block}.ss.ss nav{margin:0 -12px}.ss.ss .ss-brand{padding:16px 0 4px}.ss.ss nav a{padding:12px 12px 13px}}
+@media(max-width:700px){.ss.ss .ss-hero .ss-in,.ss.ss .ss-two,.ss.ss .ss-three{grid-template-columns:1fr}.ss.ss .ss-hero svg,.ss.ss .ss-hero img{width:220px}.ss.ss .ss-line li{grid-template-columns:1fr;gap:6px}}
+@media(max-width:520px){.ss.ss .ss-stats div{padding:22px 8px;font-size:14px}}
 .ss.ss .ss-desc{color:var(--dim)}.ss.ss .ss-desc ul{margin:14px 0;padding-left:20px}.ss.ss .ss-desc li{list-style:disc;padding:3px 0}
 .ss.ss details[open] summary{list-style-type:disclosure-open}.ss.ss blockquote,.ss.ss .ss-in>*{margin-block-end:0}.ss.ss .ss-in>.ss-top{margin-block-end:clamp(28px,4vw,48px)}
 /* Let the section fill the width of a normal Horizon page, and drop the theme's own page title above it. */
 .section:has(.ss)>*{grid-column:1/-1}.section-content-wrapper.section-content-wrapper:has(.ss){padding-block:0;gap:0}.section-content-wrapper:has(.ss)>*{width:100%}.section-content-wrapper:has(.ss)>:not(:has(.ss)){display:none}
+.ss.ss .ss-pic{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}.ss.ss .ss-pic.ss-wide{aspect-ratio:5/3}.ss.ss .ss-hero .ss-pic{width:100%;margin:0;aspect-ratio:1/1}
+.ss.ss .ss-buy{background:var(--ink3);border:1px solid var(--gold);border-radius:6px;padding:clamp(22px,3vw,36px)}.ss.ss .ss-buy ul{margin:22px 0}.ss.ss .ss-buy li{padding:11px 0;border-top:1px solid rgba(244,239,230,.12);color:var(--bone)}.ss.ss .ss-buy .ss-btn{width:100%}
+.ss.ss .ss-days{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}.ss.ss .ss-days div{background:linear-gradient(rgba(243,199,122,.34),rgba(201,166,107,.08));border-top:3px solid #F3C77A;border-radius:4px;padding:16px 6px;text-align:center}.ss.ss .ss-days b{display:block;font:400 34px/1 "Cormorant Garamond",Georgia,serif}.ss.ss .ss-days span{display:block;margin-top:8px;font-size:14px;line-height:1.35;color:var(--dim)}
+.ss.ss .ss-year{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.ss.ss .ss-year li{border:1px solid var(--line);border-radius:6px;padding:20px}.ss.ss .ss-year li:first-child{border-color:var(--gold);background:var(--ink3)}.ss.ss .ss-year b{display:block;font:400 27px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}.ss.ss .ss-year span{display:block;margin-top:6px;font-size:15px;color:var(--dim)}
+@media(max-width:900px){.ss.ss .ss-days{grid-template-columns:repeat(5,1fr)}.ss.ss .ss-year{grid-template-columns:repeat(2,1fr)}.ss.ss .ss-year li{padding:14px}}

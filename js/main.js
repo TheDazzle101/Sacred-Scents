@@ -101,9 +101,6 @@
       : "“" + cfg.drop.teaser + "”";
   }
 
-  var dropSampled = $("[data-drop-sampled]");
-  if (dropSampled) dropSampled.textContent = cfg.drop.sampled;
-
   /* ---------- tiers ---------- */
   var grid = $("[data-tiers]");
   if (grid) {
@@ -122,7 +119,6 @@
           '">Join the waitlist</a>';
 
       card.innerHTML =
-        (t.featured ? '<span class="tier-flag">Most chosen</span>' : '') +
         '<header>' +
           '<h3 class="tier-name">' + t.name + '</h3>' +
           '<p class="tier-count">' + t.candles + ' candle' + (t.candles > 1 ? 's' : '') + ' &middot; monthly</p>' +

@@ -58,23 +58,20 @@ This is the part that makes money. No code required.
 **Company / LLC**, enter your EIN and business details. Verification is usually
 same-day.
 
-### 3b. Create one product per tier
+### 3b. Create the product
 
-*Product catalogue → Add product.* Make four:
+*Product catalogue → Add product.*
 
 | Product name | Price | Billing period |
 |---|---|---|
-| Sacred Scents — The Votive | $58.00 | Monthly, recurring |
-| Sacred Scents — The Vigil | $162.00 | Monthly, recurring |
-| Sacred Scents — The Altar | $294.00 | Monthly, recurring |
-| Sacred Scents — The Sanctuary | $440.00 | Monthly, recurring |
+| Sacred Scents — The Monthly Box | $120.00 (confirm) | Monthly, recurring |
 
 Make sure **Recurring** is selected, not One-off. This is the single most
 common setup mistake.
 
-### 3c. Create a Payment Link for each
+### 3c. Create its Payment Link
 
-*Payment links → New → select the product.* For each link, turn on:
+*Payment links → New → select the product.* Turn on:
 
 - **Collect shipping address** — required, you are mailing physical goods
 - **Collect phone number** — carriers need it for delivery exceptions
@@ -88,15 +85,12 @@ Copy each `https://buy.stripe.com/...` URL.
 
 ```js
 tiers: [
-  { id: "votive",    ..., stripeLink: "https://buy.stripe.com/xxxxx" },
-  { id: "vigil",     ..., stripeLink: "https://buy.stripe.com/yyyyy" },
-  { id: "altar",     ..., stripeLink: "https://buy.stripe.com/zzzzz" },
-  { id: "sanctuary", ..., stripeLink: "https://buy.stripe.com/wwwww" }
+  { id: "monthly-box", ..., stripeLink: "https://buy.stripe.com/xxxxx" }
 ]
 ```
 
 Save, re-deploy, done. **The buttons flip from "Join the waitlist" to
-"Begin — $58/mo" automatically** as soon as a link is present, so you can launch
+"Begin — $120/mo" automatically** as soon as a link is present, so you can launch
 the page before Stripe finishes verifying you and lose nothing.
 
 ### 3e. Turn on the customer portal — do not skip this
@@ -185,20 +179,19 @@ the FAQ, and the shipping copy all update from that one number.
 
 ## Step 8 — The math on $500k/month
 
-Worth knowing precisely what the goal requires. With a realistic tier mix
-(40% Votive / 30% Vigil / 22% Altar / 8% Sanctuary), average revenue per member
-is about **$172/month**.
+Worth knowing precisely what the goal requires. At $120 a month for the box
+(confirm the price first):
 
 ```
-$500,000 ÷ $172  ≈  2,900 active members
+$500,000 ÷ $120  ≈  4,170 active members
 ```
 
-That is the whole target: **under three thousand people.** Not a mass-market
+That is the whole target: **about 4,200 people.** Not a mass-market
 number — a "fill a mid-size theatre" number. It is reachable.
 
 The thing that will actually decide it is **churn**, not acquisition. At 8%
-monthly churn you lose ~230 members every month and have to replace them before
-you grow at all. At 4% churn you only have to replace ~115.
+monthly churn you lose ~330 members every month and have to replace them before
+you grow at all. At 4% churn you only have to replace ~165.
 
 Which means the highest-leverage work is not ads. It is:
 

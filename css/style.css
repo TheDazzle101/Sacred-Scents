@@ -491,16 +491,11 @@ section { position: relative; }
 /* ---------- tiers ---------- */
 .tiers {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: minmax(0, 460px);
+  justify-content: center;
   gap: 16px;
   align-items: stretch;
   padding-top: 12px;
-}
-@media (max-width: 1040px) {
-  .tiers { grid-template-columns: repeat(2, 1fr); gap: 20px; }
-}
-@media (max-width: 600px) {
-  .tiers { grid-template-columns: 1fr; }
 }
 
 .tier {

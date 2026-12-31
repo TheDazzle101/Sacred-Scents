@@ -1,8 +1,10 @@
 # Sacred Scents
 
 Landing page and membership storefront for Sacred Scents — a monthly candle
-membership where hundreds of scents are sampled each cycle and exactly one is
-chosen, poured, and shipped the first week of the month.
+membership. Hundreds of scents are tested, and members get ten hand-poured 4 oz
+candles in the scent chosen for the month. Each scent then joins the shop.
+
+The Shopify version of the store lives in [`shopify/`](shopify/).
 
 **→ To launch, follow [`SETUP.md`](SETUP.md).**
 
@@ -48,7 +50,7 @@ Each tier's button reads `stripeLink` from the config:
 
 - **Empty string** → the button becomes *"Join the waitlist"* and scrolls to the
   email form.
-- **A `https://buy.stripe.com/...` URL** → the button becomes *"Begin — $58/mo"*
+- **A `https://buy.stripe.com/...` URL** → the button becomes *"Begin — $120/mo"*
   and goes straight to Stripe Checkout.
 
 So the site is safe to publish before Stripe finishes verifying your account —
