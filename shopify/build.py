@@ -49,7 +49,7 @@ def blank(text):
 
 def photo(name, alt, cls=""):
     """A real photo from shopify/photos, or its Shopify file once uploaded."""
-    return f'<img class="ss-pic {cls}" src="{name}" alt="{alt}">'
+    return f'<img class="{f"ss-pic {cls}".strip()}" src="{name}" alt="{alt}">'
 
 
 def space(text):
