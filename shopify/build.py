@@ -15,7 +15,7 @@ DIST = HERE / "dist"
 CSS = (HERE / "style.css").read_text()
 FONTS = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:'
          'ital,wght@0,400;1,400&family=Inter:wght@400;600&display=swap">')
-STYLE_FILE = "ss-style-2.css"
+STYLE_FILE = "ss-style-3.css"
 
 TABS = [
     ("sacred-scents", "Home", "Sacred Scents"),
@@ -77,10 +77,12 @@ LIT = photo("ss-candles-lit.jpg", "Three lit Sacred Scents candles in black tins
 SEALS = photo("ss-seals-top.jpg", "Sacred Scents candles from above, each with a sacred-geometry seal in the wax")
 SHELF = photo("ss-testing-shelf.jpg", "Shelves of test candles in different colors and scents", "ss-wide")
 
-# The September flyer says $120 a month. The owner has not confirmed it for the 10-candle box.
-PRICE = blank("$120")
-PRICE_NOTE = blank("Confirm your price")
-TERMS = ("Your card is charged when you join, then every month until you cancel. "
+# Launch prices the owner set on 31 December 2026: (dates, monthly, yearly). They end March 15, 2027.
+# The owner's likely standard price after that is not final, so no page names it.
+SALES = [("Through January 15", 55, 550), ("January 16 to February 15", 65, 650), ("February 16 to March 15", 75, 750)]
+PRICES = ('<ul class="ss-prices">' + "".join(
+    f"<li><span>{when}</span><b>${month} a month</b><span>or ${year} for the year</span></li>" for when, month, year in SALES) + "</ul>")
+TERMS = ("Your card is charged when you join, then every month or every year, whichever you pick, until you cancel. "
          "Skip, pause or cancel online from your account at any time.")
 SAGE = ("Every candle has pure sage extract in it. People have long turned to sage to clear the energy of a space. "
         "We tested ours to make sure it never gets in the way of the month’s scent.")
@@ -97,7 +99,7 @@ WHY_TEN = ("Why ten candles?",
             "Burn for up to 4 hours at a time, then let the candle cool for 2 hours before you light it again."])
 
 BUY = ('<div class="ss-buy"><h3>The Monthly Box</h3>'
-       f'<div class="ss-price">{PRICE} <small>a month</small></div>{PRICE_NOTE}'
+       f'<p>Launch prices</p>{PRICES}<p class="ss-small">Pay for the year and get 12 months for the price of 10.</p>'
        '<ul><li>Ten 4 oz candles in the month’s chosen scent</li><li>More than 24 hours of burn time in each one</li>'
        '<li>Pure sage extract in every candle</li><li>The Scent Letter, with the story behind the scent</li></ul>'
        f'<a class="ss-btn" href="/products/{BOX["handle"]}">Start my monthly box</a><p class="ss-small">{TERMS}</p></div>')
@@ -122,7 +124,7 @@ PAGES = {
         '<section class="ss-hero"><div class="ss-in"><div><h1>A candle for every day of the month</h1>'
         '<p>We test hundreds of scents, choose one for the month and send you ten hand-poured candles. Each has pure sage extract in it.</p>'
         f'<div class="ss-act">{button("See the monthly box", "sacred-scents-membership")}{button("See the scents", "sacred-scents-shop", True)}</div>'
-        f'<p class="ss-small">{PRICE} a month for ten 4 oz candles. Skip or cancel online.</p></div>{LIT}</div></section>'
+        f'<p class="ss-small">Launch prices start at $55 a month and end March 15, 2027. Skip or cancel online.</p></div>{LIT}</div></section>'
         '<div class="ss-stats"><div><b>10</b>candles in every box</div><div><b>24+</b>hours of burn time in each</div><div><b>12</b>new scents in 2027</div></div>'
         + band(top("How it works") + HOW)
         + band(top("Ten candles, one month", "Light one for about 8 hours a day, in burns of up to 4 hours, and each candle lasts around 3 days. "
@@ -187,7 +189,7 @@ PAGES = {
 
     "sacred-scents-perks":
         band(top("The longer you stay, the more you get", "Every member earns these. " + blank("Suggested perks: keep, change or remove any"), "h1") +
-             '<ul class="ss-line"><li><b>Day one</b><div><h3>Your price is locked</h3><p>Join as a founding member and your monthly price stays the same for as long as you stay.</p></div></li>'
+             f'<ul class="ss-line"><li><b>Day one</b><div><h3>A launch price</h3><p>Join by March 15, 2027 and you start at a launch price. {blank("does it stay the same after the sale ends?")}</p></div></li>'
              '<li><b>Every month</b><div><h3>The new scent first</h3><p>Your box arrives before the scent goes on sale in the shop, with The Scent Letter inside.</p></div></li>'
              '<li><b>Month 3</b><div><h3>A candle care kit</h3><p>A wick trimmer and care card, to help every candle burn evenly.</p></div></li>'
              '<li><b>Month 6</b><div><h3>A bonus candle</h3><p>An extra candle from the shop, in the scent you choose.</p></div></li>'
@@ -199,7 +201,9 @@ PAGES = {
     "sacred-scents-questions":
         band(top("Questions", "Straight answers before you join.", "h1") + faq([
             WHY_TEN, CUTOFF, CANCEL,
-            ("When am I charged?", ["When you join, then once a month on your renewal date until you cancel. You get an email before each renewal."]),
+            ("When am I charged?", ["When you join, then once a month or once a year on your renewal date, depending on the plan you pick, until you cancel. You get an email before each renewal."]),
+            ("What do I get if I pay for the year?", ["A box every month for 12 months. During the launch you pay for 10 of them. "
+                                                     + blank("your refund rule if a yearly member cancels early")]),
             ("How big a room does one candle fill?", ["One 4 oz candle fills a bedroom or a living room."]),
             ("Will I smell the sage?", [SAGE]),
             ("Can I buy a scent again?", ["Yes. After members get it, each month’s scent joins the shop. By the end of 2027 there will be twelve to choose from."]),
@@ -229,10 +233,10 @@ DESCRIPTION = ('<p>Ten hand-poured 4 oz candles a month, in a new scent chosen f
 
 def product_view():
     return (f'<section class="ss-band"><div class="ss-in"><div class="ss-two" style="align-items:start">{SEALS}<div><h1>Monthly Box</h1>'
-            f'<div class="ss-price">{PRICE} <small>a month</small></div><div class="ss-desc" style="margin:20px 0">{DESCRIPTION}</div>'
-            '<div style="border:1px solid var(--gold);border-radius:6px;padding:16px 18px"><b>Deliver every month</b><p>Skip, pause or cancel anytime</p></div>'
+            f'{PRICES}<div class="ss-desc" style="margin:20px 0">{DESCRIPTION}</div>'
+            '<div style="border:1px solid var(--gold);border-radius:6px;padding:16px 18px"><b>Pay monthly</b><p>Skip, pause or cancel anytime</p></div><div style="border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin-top:10px"><b>Pay yearly</b><p>12 months for the price of 10</p></div>'
             '<div class="ss-act"><button class="ss-btn" type="button" data-buy>Subscribe now</button></div>'
-            '<p class="ss-small" data-msg role="status">This box and button come from the Shopify Subscriptions app once the monthly plan is set up.</p></div></div></div></section>')
+            '<p class="ss-small" data-msg role="status">This box and button come from the Shopify Subscriptions app once the plans are set up.</p></div></div></div></section>')
 
 
 PREVIEW = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=816">
+<title>Sacred Scents launch prices flyer</title>
+<style>
+  @font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 300 700; src: url(fonts/cormorant.woff2) format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 300 700; src: url(fonts/cormorant-italic.woff2) format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; src: url(fonts/inter.woff2) format("woff2"); }
+
+  :root {
+    --ink: #0B0A0D;
+    --bone: #F4EFE6;
+    --bone-dim: #B5ADA2;
+    --gold: #C9A66B;
+    --gold-lit: #E8CFA0;
+    --gold-deep: #9C7A45;
+    --line: rgba(201, 166, 107, 0.28);
+    --serif: "Cormorant Garamond", Garamond, Georgia, serif;
+    --sans: "Inter", Helvetica, Arial, sans-serif;
+  }
+
+  @page { size: 8.5in 11in; margin: 0; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: #2a262e; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .page {
+    position: relative;
+    width: 816px;
+    height: 1056px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--ink);
+    color: var(--bone);
+    font-family: var(--sans);
+  }
+  .page::before {
+    content: ""; position: absolute; inset: 14px; z-index: 20; pointer-events: none;
+    border: 1px solid var(--line);
+  }
+
+  /* ---------- hero: ambassador + product ---------- */
+  .hero { position: relative; height: 590px; }
+
+  .ambassador {
+    position: absolute; left: 0; top: 0; width: 452px; height: 592px; overflow: hidden;
+  }
+  .ambassador img {
+    width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%;
+  }
+  .ambassador::after {
+    content: ""; position: absolute; inset: -2px;
+    background:
+      linear-gradient(to left, var(--ink) 0%, rgba(11,10,13,0.85) 14%, rgba(11,10,13,0.35) 30%, rgba(11,10,13,0) 48%),
+      linear-gradient(to top, var(--ink) 0%, rgba(11,10,13,0.75) 18%, rgba(11,10,13,0) 42%);
+  }
+
+  .quote {
+    position: absolute; z-index: 3; left: 40px; top: 404px; width: 230px;
+  }
+  .quote p {
+    font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 21px; line-height: 1.18;
+    color: var(--bone); text-shadow: 0 2px 12px rgba(0,0,0,0.9);
+  }
+  .quote p::before {
+    content: "\201C"; display: block; font-size: 54px; line-height: 0.6; color: var(--gold); font-style: normal;
+    margin-bottom: 6px;
+  }
+  .quote cite {
+    display: block; margin-top: 10px; font-style: normal; font-size: 8px; letter-spacing: 0.3em;
+    color: var(--gold); font-weight: 600;
+  }
+
+  .pitch {
+    position: absolute; z-index: 2; right: 40px; top: 34px; width: 330px; text-align: center;
+  }
+  .pitch .lockup {
+    width: 176px; margin: 0 auto; display: block;
+  }
+  .pitch h1 {
+    margin-top: 18px;
+    font-family: var(--serif); font-weight: 300; font-size: 50px; line-height: 0.96;
+  }
+  .pitch h1 em { font-style: italic; color: var(--gold-lit); }
+  .pitch p {
+    margin-top: 12px; font-size: 12px; line-height: 1.55; color: var(--bone-dim);
+  }
+  .pitch p strong { color: var(--bone); font-weight: 500; }
+
+  .tin {
+    position: absolute; z-index: 4; left: 296px; top: 384px; width: 300px;
+  }
+  .tin svg { width: 300px; height: 215px; }
+
+  /* ---------- seals ---------- */
+  .seals { padding: 4px 56px 0; }
+  .eyebrow {
+    display: flex; align-items: center; gap: 14px; justify-content: center;
+    font-size: 9px; letter-spacing: 0.42em; color: var(--gold); font-weight: 600;
+  }
+  .eyebrow::before, .eyebrow::after { content: ""; flex: 0 0 64px; height: 1px; background: var(--line); }
+  .seal-row { display: flex; justify-content: space-between; margin-top: 14px; }
+  .seal { width: 150px; text-align: center; }
+  .seal .disc {
+    width: 104px; height: 104px; margin: 0 auto; border-radius: 50%;
+    padding: 4px; background: conic-gradient(from 200deg, var(--gold-deep), var(--gold-lit), var(--gold), var(--gold-deep), var(--gold-lit), var(--gold-deep));
+    box-shadow: 0 0 0 5px var(--ink), 0 0 0 6px var(--line), 0 10px 30px rgba(0,0,0,0.6);
+  }
+  .seal img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+  .seal h3 { margin-top: 11px; font-family: var(--serif); font-weight: 500; font-size: 17px; line-height: 1.1; }
+  .seal small {
+    display: block; margin-top: 3px; font-size: 8px; letter-spacing: 0.24em; color: var(--bone-dim);
+    text-transform: uppercase;
+  }
+
+  /* ---------- promise ---------- */
+  .promise {
+    display: grid; grid-template-columns: 210px 1fr; gap: 28px; align-items: center;
+    padding: 22px 56px 0;
+  }
+  .promise h2 { font-family: var(--serif); font-weight: 300; font-size: 33px; line-height: 1.02; }
+  .promise h2 em { font-style: italic; color: var(--gold-lit); }
+  .promise ul {
+    list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px;
+  }
+  .promise li {
+    position: relative; padding-left: 20px; font-size: 10.5px; line-height: 1.45; color: var(--bone-dim);
+  }
+  .promise li strong { display: block; color: var(--bone); font-weight: 500; font-size: 11px; }
+  .promise li::before {
+    content: ""; position: absolute; left: 1px; top: 3px; width: 9px; height: 10px;
+    background: var(--gold);
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  }
+
+  /* ---------- CTA band ---------- */
+  .cta {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 118px;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 56px;
+    border-top: 1px solid var(--line);
+    background: linear-gradient(90deg, rgba(11,10,13,0.96) 0%, rgba(11,10,13,0.80) 55%, rgba(11,10,13,0.55) 100%),
+                url(images/candles-lit.jpg) 50% 34% / cover;
+  }
+  .cta .offer small { display: block; font-size: 8.5px; letter-spacing: 0.36em; color: var(--gold); font-weight: 600; }
+  .cta .offer b { display: block; margin-top: 6px; font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1; }
+  .cta .offer b em { font-style: italic; color: var(--gold-lit); }
+  .cta .offer span { display: block; margin-top: 6px; font-size: 10.5px; color: var(--bone-dim); }
+  .cta .where { text-align: right; }
+  .cta .btn {
+    display: inline-block; padding: 11px 22px; border-radius: 2px;
+    background: linear-gradient(180deg, var(--gold-lit), var(--gold));
+    color: var(--ink); font-size: 10px; font-weight: 600; letter-spacing: 0.3em;
+  }
+  .cta .url { margin-top: 10px; font-family: var(--serif); font-size: 21px; letter-spacing: 0.04em; }
+  .cta .ig { margin-top: 2px; font-size: 10px; letter-spacing: 0.18em; color: var(--bone-dim); }
+
+  @media print { html, body { background: var(--ink); } .page { margin: 0; } }
+
+  .cta .qr { width: 78px; height: 78px; display: block; }
+  .cta .where { display: flex; align-items: center; gap: 18px; }
+  .ladder b, .price, .facts b { font-variant-numeric: lining-nums; }
+  .cta .btn { letter-spacing: 0.2em; }
+  .cta .url { font-size: 15px; line-height: 1.25; letter-spacing: 0.02em; }
+  .facts { display: flex; justify-content: space-between; margin-top: 14px; }
+  .facts div { font-size: 11px; color: var(--bone-dim); text-align: center; flex: 1; }
+  .facts b { display: block; font-family: var(--serif); font-weight: 400; font-size: 27px; line-height: 1.1; color: var(--gold-lit); }
+
+  .hero { height: 592px; } .tin { top: 366px; } .seals { position: relative; z-index: 5; }
+  .pitch h1 { font-size: 46px; }
+  .quote { top: 420px; } .quote p::before { content: none; }
+  .seal .disc { width: 88px; height: 88px; } .seal h3 { font-size: 15px; margin-top: 9px; } .seal small { display: none; }
+  .prices { padding: 22px 56px 0; }
+  .ladder { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 14px; }
+  .ladder div { border: 1px solid var(--line); border-radius: 4px; padding: 13px 10px 12px; text-align: center; }
+  .ladder div:first-child { border-color: var(--gold-lit); background: rgba(201,166,107,0.1); }
+  .ladder small { display: block; font-size: 11px; color: var(--gold-lit); font-weight: 500; }
+  .ladder b { display: block; margin-top: 3px; font-family: var(--serif); font-weight: 400; font-size: 42px; line-height: 1; }
+  .ladder b i { font: 400 12px var(--sans); color: var(--bone-dim); }
+  .ladder span { display: block; margin-top: 5px; font-size: 11px; color: var(--bone); }
+  .fine { margin-top: 11px; text-align: center; font-size: 10.5px; color: var(--bone-dim); }
+</style>
+</head>
+<body>
+
+<!-- Shared emblem geometry (double-eight mark from assets/logo-mark.svg) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="glyph" d="M70,4 L124,40 L124,80 L70,110 L124,140 L124,180 L70,216 L16,180 L16,140 L70,110 L16,80 L16,40 Z" fill="none"/>
+    <g id="emblem">
+      <g transform="translate(0,20)">
+        <use href="#glyph" stroke-width="8" stroke-linejoin="round"/>
+        <use href="#glyph" stroke-width="5" stroke-linejoin="round" transform="translate(70,110) scale(0.72) translate(-70,-110)"/>
+        <line x1="95" y1="24" x2="95" y2="96" stroke-width="6" stroke-linecap="round"/>
+        <line x1="45" y1="124" x2="45" y2="196" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(135,20)">
+        <use href="#glyph" stroke-width="8" stroke-linejoin="round"/>
+        <use href="#glyph" stroke-width="5" stroke-linejoin="round" transform="translate(70,110) scale(0.72) translate(-70,-110)"/>
+        <line x1="95" y1="24" x2="95" y2="96" stroke-width="6" stroke-linecap="round"/>
+        <line x1="45" y1="124" x2="45" y2="196" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g>
+  </defs>
+</svg>
+
+<main class="page">
+
+  <section class="hero">
+    <div class="ambassador">
+      <img src="images/ambassador.jpg" alt="The Sacred Scents ambassador">
+    </div>
+
+    <blockquote class="quote">
+      <p>Pure sage extract in every candle, tested to stay out of the scent’s way.</p>
+    </blockquote>
+
+    <div class="pitch">
+      <img class="lockup" src="images/logo-stacked.png" alt="Sacred Scents — One scent · Every month">
+      <h1>A candle for <em>every day</em> of the month</h1>
+      <p>We test hundreds of scents and choose a new one each month. You get <strong>ten hand-poured 4 oz candles</strong> in that scent, delivered.</p>
+    </div>
+
+    <div class="tin">
+      <svg viewBox="0 0 330 236" aria-label="Sacred Scents tin: emblem on the lid, logo on the side">
+        <defs>
+          <linearGradient id="side" x1="0" x2="1">
+            <stop offset="0" stop-color="#050506"/>
+            <stop offset="0.18" stop-color="#1c1a20"/>
+            <stop offset="0.34" stop-color="#34313a"/>
+            <stop offset="0.5" stop-color="#1a181d"/>
+            <stop offset="0.85" stop-color="#0c0b0e"/>
+            <stop offset="1" stop-color="#030303"/>
+          </linearGradient>
+          <linearGradient id="lidSide" x1="0" x2="1">
+            <stop offset="0" stop-color="#070708"/>
+            <stop offset="0.3" stop-color="#3a3740"/>
+            <stop offset="0.5" stop-color="#1f1d23"/>
+            <stop offset="1" stop-color="#050506"/>
+          </linearGradient>
+          <radialGradient id="lidTop" cx="0.38" cy="0.3" r="0.9">
+            <stop offset="0" stop-color="#2e2b33"/>
+            <stop offset="0.6" stop-color="#16141a"/>
+            <stop offset="1" stop-color="#0a090c"/>
+          </radialGradient>
+          <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#9C7A45"/>
+            <stop offset="0.35" stop-color="#F1DDB2"/>
+            <stop offset="0.55" stop-color="#C9A66B"/>
+            <stop offset="0.8" stop-color="#E8CFA0"/>
+            <stop offset="1" stop-color="#8E6D3C"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#C9A66B" stop-opacity="0.22"/>
+            <stop offset="1" stop-color="#C9A66B" stop-opacity="0"/>
+          </radialGradient>
+          <path id="sideArc" d="M64,128 A116,19 0 0 0 296,128"/>
+          <path id="sideArc2" d="M64,151 A116,17 0 0 0 296,151"/>
+        </defs>
+
+        <ellipse cx="180" cy="120" rx="160" ry="110" fill="url(#glow)"/>
+        <!-- floor shadow -->
+        <ellipse cx="182" cy="206" rx="132" ry="22" fill="#000" opacity="0.75"/>
+
+        <!-- body -->
+        <path d="M64,98 L64,192 A116,32 0 0 0 296,192 L296,98 Z" fill="url(#side)"/>
+        <!-- lid rim -->
+        <path d="M58,70 L58,100 A122,36 0 0 0 302,100 L302,70 Z" fill="url(#lidSide)"/>
+        <path d="M58,100 A122,36 0 0 0 302,100" fill="none" stroke="#000" stroke-width="1.5" opacity="0.8"/>
+        <!-- lid top -->
+        <ellipse cx="180" cy="70" rx="122" ry="36" fill="url(#lidTop)"/>
+        <ellipse cx="180" cy="70" rx="122" ry="36" fill="none" stroke="#4a4650" stroke-width="1"/>
+        <ellipse cx="180" cy="71" rx="112" ry="32" fill="none" stroke="#000" stroke-opacity="0.55" stroke-width="1.2"/>
+
+        <!-- emblem printed on lid (foreshortened onto the lid plane) -->
+        <g transform="translate(180,71) scale(1,0.30) translate(-62,-57)">
+          <g transform="scale(0.435)" stroke="url(#foil)" fill="none"><use href="#emblem"/></g>
+        </g>
+
+        <!-- logo wrapped around the side -->
+        <text font-family="Cormorant Garamond, Georgia, serif" font-size="18" letter-spacing="4.5" fill="url(#foil)" text-anchor="middle">
+          <textPath href="#sideArc" startOffset="50%">SACRED SCENTS</textPath>
+        </text>
+        <text font-family="Inter, Helvetica, sans-serif" font-size="5.6" letter-spacing="2.4" fill="#C9A66B" text-anchor="middle" font-weight="600">
+          <textPath href="#sideArc2" startOffset="50%">ONE SCENT · EVERY MONTH</textPath>
+        </text>
+
+        <!-- specular highlights -->
+        <rect x="112" y="100" width="7" height="118" fill="#fff" opacity="0.05"/>
+        <path d="M92,48 Q140,36 190,35" stroke="#fff" stroke-opacity="0.18" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="seals">
+    <div class="eyebrow">THE SEALS</div>
+    <div class="seal-row">
+      <div class="seal">
+        <div class="disc"><img src="images/seal-flower.jpg" alt=""></div>
+        <h3>Flower of Life</h3><small>Creation &middot; Unity</small>
+      </div>
+      <div class="seal">
+        <div class="disc"><img src="images/seal-hamsa.jpg" alt=""></div>
+        <h3>Hand of Hamsa</h3><small>Protection</small>
+      </div>
+      <div class="seal">
+        <div class="disc"><img src="images/seal-om.jpg" alt=""></div>
+        <h3>Om Mandala</h3><small>Stillness &middot; Focus</small>
+      </div>
+      <div class="seal">
+        <div class="disc"><img src="images/seal-metatron.jpg" alt=""></div>
+        <h3>Metatron&rsquo;s Cube</h3><small>Balance &middot; Clarity</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="prices">
+    <div class="eyebrow">LAUNCH PRICES</div>
+    <div class="ladder">
+      <div><small>Through January 15</small><b>$55 <i>a month</i></b><span>or $550 for the year</span></div>
+      <div><small>January 16 to February 15</small><b>$65 <i>a month</i></b><span>or $650 for the year</span></div>
+      <div><small>February 16 to March 15</small><b>$75 <i>a month</i></b><span>or $750 for the year</span></div>
+    </div>
+    <p class="fine">Pay for the year and get 12 months for the price of 10. Launch prices end March 15, 2027.</p>
+  </section>
+
+  <footer class="cta">
+    <div class="offer">
+      <small>THE MONTHLY BOX</small>
+      <b>Your ritual, <em>delivered.</em></b>
+      <span>Ten candles a month, 24+ hours of burn time each.<br>Renews automatically. Skip or cancel online.</span>
+    </div>
+    <div class="where"><div><span class="btn">START MY BOX</span><div class="url">gigglemeviciously.com<br>/pages/sacred-scents</div></div><svg class="qr" viewBox="0 0 100 100" role="img" aria-label="QR code for the Sacred Scents page"><rect width="100" height="100" fill="#F4EFE6"/><path shape-rendering="crispEdges" d="M9.000,9.000h2.485v2.485h-2.485zM11.485,9.000h2.485v2.485h-2.485zM13.970,9.000h2.485v2.485h-2.485zM16.455,9.000h2.485v2.485h-2.485zM18.939,9.000h2.485v2.485h-2.485zM21.424,9.000h2.485v2.485h-2.485zM23.909,9.000h2.485v2.485h-2.485zM28.879,9.000h2.485v2.485h-2.485zM31.364,9.000h2.485v2.485h-2.485zM33.848,9.000h2.485v2.485h-2.485zM38.818,9.000h2.485v2.485h-2.485zM43.788,9.000h2.485v2.485h-2.485zM48.758,9.000h2.485v2.485h-2.485zM61.182,9.000h2.485v2.485h-2.485zM63.667,9.000h2.485v2.485h-2.485zM73.606,9.000h2.485v2.485h-2.485zM76.091,9.000h2.485v2.485h-2.485zM78.576,9.000h2.485v2.485h-2.485zM81.061,9.000h2.485v2.485h-2.485zM83.545,9.000h2.485v2.485h-2.485zM86.030,9.000h2.485v2.485h-2.485zM88.515,9.000h2.485v2.485h-2.485zM9.000,11.485h2.485v2.485h-2.485zM23.909,11.485h2.485v2.485h-2.485zM28.879,11.485h2.485v2.485h-2.485zM31.364,11.485h2.485v2.485h-2.485zM33.848,11.485h2.485v2.485h-2.485zM38.818,11.485h2.485v2.485h-2.485zM48.758,11.485h2.485v2.485h-2.485zM51.242,11.485h2.485v2.485h-2.485zM56.212,11.485h2.485v2.485h-2.485zM61.182,11.485h2.485v2.485h-2.485zM68.636,11.485h2.485v2.485h-2.485zM73.606,11.485h2.485v2.485h-2.485zM88.515,11.485h2.485v2.485h-2.485zM9.000,13.970h2.485v2.485h-2.485zM13.970,13.970h2.485v2.485h-2.485zM16.455,13.970h2.485v2.485h-2.485zM18.939,13.970h2.485v2.485h-2.485zM23.909,13.970h2.485v2.485h-2.485zM28.879,13.970h2.485v2.485h-2.485zM31.364,13.970h2.485v2.485h-2.485zM46.273,13.970h2.485v2.485h-2.485zM51.242,13.970h2.485v2.485h-2.485zM53.727,13.970h2.485v2.485h-2.485zM58.697,13.970h2.485v2.485h-2.485zM61.182,13.970h2.485v2.485h-2.485zM73.606,13.970h2.485v2.485h-2.485zM78.576,13.970h2.485v2.485h-2.485zM81.061,13.970h2.485v2.485h-2.485zM83.545,13.970h2.485v2.485h-2.485zM88.515,13.970h2.485v2.485h-2.485zM9.000,16.455h2.485v2.485h-2.485zM13.970,16.455h2.485v2.485h-2.485zM16.455,16.455h2.485v2.485h-2.485zM18.939,16.455h2.485v2.485h-2.485zM23.909,16.455h2.485v2.485h-2.485zM31.364,16.455h2.485v2.485h-2.485zM36.333,16.455h2.485v2.485h-2.485zM38.818,16.455h2.485v2.485h-2.485zM46.273,16.455h2.485v2.485h-2.485zM56.212,16.455h2.485v2.485h-2.485zM61.182,16.455h2.485v2.485h-2.485zM66.152,16.455h2.485v2.485h-2.485zM68.636,16.455h2.485v2.485h-2.485zM73.606,16.455h2.485v2.485h-2.485zM78.576,16.455h2.485v2.485h-2.485zM81.061,16.455h2.485v2.485h-2.485zM83.545,16.455h2.485v2.485h-2.485zM88.515,16.455h2.485v2.485h-2.485zM9.000,18.939h2.485v2.485h-2.485zM13.970,18.939h2.485v2.485h-2.485zM16.455,18.939h2.485v2.485h-2.485zM18.939,18.939h2.485v2.485h-2.485zM23.909,18.939h2.485v2.485h-2.485zM28.879,18.939h2.485v2.485h-2.485zM36.333,18.939h2.485v2.485h-2.485zM41.303,18.939h2.485v2.485h-2.485zM43.788,18.939h2.485v2.485h-2.485zM46.273,18.939h2.485v2.485h-2.485zM51.242,18.939h2.485v2.485h-2.485zM53.727,18.939h2.485v2.485h-2.485zM58.697,18.939h2.485v2.485h-2.485zM61.182,18.939h2.485v2.485h-2.485zM73.606,18.939h2.485v2.485h-2.485zM78.576,18.939h2.485v2.485h-2.485zM81.061,18.939h2.485v2.485h-2.485zM83.545,18.939h2.485v2.485h-2.485zM88.515,18.939h2.485v2.485h-2.485zM9.000,21.424h2.485v2.485h-2.485zM23.909,21.424h2.485v2.485h-2.485zM31.364,21.424h2.485v2.485h-2.485zM36.333,21.424h2.485v2.485h-2.485zM41.303,21.424h2.485v2.485h-2.485zM43.788,21.424h2.485v2.485h-2.485zM51.242,21.424h2.485v2.485h-2.485zM58.697,21.424h2.485v2.485h-2.485zM66.152,21.424h2.485v2.485h-2.485zM73.606,21.424h2.485v2.485h-2.485zM88.515,21.424h2.485v2.485h-2.485zM9.000,23.909h2.485v2.485h-2.485zM11.485,23.909h2.485v2.485h-2.485zM13.970,23.909h2.485v2.485h-2.485zM16.455,23.909h2.485v2.485h-2.485zM18.939,23.909h2.485v2.485h-2.485zM21.424,23.909h2.485v2.485h-2.485zM23.909,23.909h2.485v2.485h-2.485zM28.879,23.909h2.485v2.485h-2.485zM33.848,23.909h2.485v2.485h-2.485zM38.818,23.909h2.485v2.485h-2.485zM43.788,23.909h2.485v2.485h-2.485zM48.758,23.909h2.485v2.485h-2.485zM53.727,23.909h2.485v2.485h-2.485zM58.697,23.909h2.485v2.485h-2.485zM63.667,23.909h2.485v2.485h-2.485zM68.636,23.909h2.485v2.485h-2.485zM73.606,23.909h2.485v2.485h-2.485zM76.091,23.909h2.485v2.485h-2.485zM78.576,23.909h2.485v2.485h-2.485zM81.061,23.909h2.485v2.485h-2.485zM83.545,23.909h2.485v2.485h-2.485zM86.030,23.909h2.485v2.485h-2.485zM88.515,23.909h2.485v2.485h-2.485zM31.364,26.394h2.485v2.485h-2.485zM36.333,26.394h2.485v2.485h-2.485zM38.818,26.394h2.485v2.485h-2.485zM41.303,26.394h2.485v2.485h-2.485zM56.212,26.394h2.485v2.485h-2.485zM58.697,26.394h2.485v2.485h-2.485zM63.667,26.394h2.485v2.485h-2.485zM66.152,26.394h2.485v2.485h-2.485zM68.636,26.394h2.485v2.485h-2.485zM9.000,28.879h2.485v2.485h-2.485zM16.455,28.879h2.485v2.485h-2.485zM18.939,28.879h2.485v2.485h-2.485zM21.424,28.879h2.485v2.485h-2.485zM23.909,28.879h2.485v2.485h-2.485zM26.394,28.879h2.485v2.485h-2.485zM28.879,28.879h2.485v2.485h-2.485zM33.848,28.879h2.485v2.485h-2.485zM36.333,28.879h2.485v2.485h-2.485zM43.788,28.879h2.485v2.485h-2.485zM46.273,28.879h2.485v2.485h-2.485zM48.758,28.879h2.485v2.485h-2.485zM51.242,28.879h2.485v2.485h-2.485zM56.212,28.879h2.485v2.485h-2.485zM68.636,28.879h2.485v2.485h-2.485zM71.121,28.879h2.485v2.485h-2.485zM78.576,28.879h2.485v2.485h-2.485zM83.545,28.879h2.485v2.485h-2.485zM86.030,28.879h2.485v2.485h-2.485zM88.515,28.879h2.485v2.485h-2.485zM11.485,31.364h2.485v2.485h-2.485zM13.970,31.364h2.485v2.485h-2.485zM18.939,31.364h2.485v2.485h-2.485zM21.424,31.364h2.485v2.485h-2.485zM28.879,31.364h2.485v2.485h-2.485zM31.364,31.364h2.485v2.485h-2.485zM46.273,31.364h2.485v2.485h-2.485zM56.212,31.364h2.485v2.485h-2.485zM63.667,31.364h2.485v2.485h-2.485zM66.152,31.364h2.485v2.485h-2.485zM78.576,31.364h2.485v2.485h-2.485zM81.061,31.364h2.485v2.485h-2.485zM83.545,31.364h2.485v2.485h-2.485zM9.000,33.848h2.485v2.485h-2.485zM11.485,33.848h2.485v2.485h-2.485zM18.939,33.848h2.485v2.485h-2.485zM23.909,33.848h2.485v2.485h-2.485zM36.333,33.848h2.485v2.485h-2.485zM43.788,33.848h2.485v2.485h-2.485zM46.273,33.848h2.485v2.485h-2.485zM48.758,33.848h2.485v2.485h-2.485zM51.242,33.848h2.485v2.485h-2.485zM53.727,33.848h2.485v2.485h-2.485zM61.182,33.848h2.485v2.485h-2.485zM63.667,33.848h2.485v2.485h-2.485zM66.152,33.848h2.485v2.485h-2.485zM73.606,33.848h2.485v2.485h-2.485zM78.576,33.848h2.485v2.485h-2.485zM81.061,33.848h2.485v2.485h-2.485zM83.545,33.848h2.485v2.485h-2.485zM86.030,33.848h2.485v2.485h-2.485zM88.515,33.848h2.485v2.485h-2.485zM11.485,36.333h2.485v2.485h-2.485zM18.939,36.333h2.485v2.485h-2.485zM26.394,36.333h2.485v2.485h-2.485zM28.879,36.333h2.485v2.485h-2.485zM31.364,36.333h2.485v2.485h-2.485zM33.848,36.333h2.485v2.485h-2.485zM36.333,36.333h2.485v2.485h-2.485zM38.818,36.333h2.485v2.485h-2.485zM43.788,36.333h2.485v2.485h-2.485zM46.273,36.333h2.485v2.485h-2.485zM51.242,36.333h2.485v2.485h-2.485zM71.121,36.333h2.485v2.485h-2.485zM73.606,36.333h2.485v2.485h-2.485zM76.091,36.333h2.485v2.485h-2.485zM83.545,36.333h2.485v2.485h-2.485zM86.030,36.333h2.485v2.485h-2.485zM88.515,36.333h2.485v2.485h-2.485zM23.909,38.818h2.485v2.485h-2.485zM26.394,38.818h2.485v2.485h-2.485zM28.879,38.818h2.485v2.485h-2.485zM31.364,38.818h2.485v2.485h-2.485zM41.303,38.818h2.485v2.485h-2.485zM43.788,38.818h2.485v2.485h-2.485zM48.758,38.818h2.485v2.485h-2.485zM51.242,38.818h2.485v2.485h-2.485zM53.727,38.818h2.485v2.485h-2.485zM58.697,38.818h2.485v2.485h-2.485zM66.152,38.818h2.485v2.485h-2.485zM73.606,38.818h2.485v2.485h-2.485zM76.091,38.818h2.485v2.485h-2.485zM88.515,38.818h2.485v2.485h-2.485zM18.939,41.303h2.485v2.485h-2.485zM21.424,41.303h2.485v2.485h-2.485zM26.394,41.303h2.485v2.485h-2.485zM31.364,41.303h2.485v2.485h-2.485zM33.848,41.303h2.485v2.485h-2.485zM48.758,41.303h2.485v2.485h-2.485zM56.212,41.303h2.485v2.485h-2.485zM61.182,41.303h2.485v2.485h-2.485zM66.152,41.303h2.485v2.485h-2.485zM76.091,41.303h2.485v2.485h-2.485zM81.061,41.303h2.485v2.485h-2.485zM83.545,41.303h2.485v2.485h-2.485zM9.000,43.788h2.485v2.485h-2.485zM13.970,43.788h2.485v2.485h-2.485zM21.424,43.788h2.485v2.485h-2.485zM23.909,43.788h2.485v2.485h-2.485zM26.394,43.788h2.485v2.485h-2.485zM28.879,43.788h2.485v2.485h-2.485zM31.364,43.788h2.485v2.485h-2.485zM33.848,43.788h2.485v2.485h-2.485zM36.333,43.788h2.485v2.485h-2.485zM38.818,43.788h2.485v2.485h-2.485zM41.303,43.788h2.485v2.485h-2.485zM43.788,43.788h2.485v2.485h-2.485zM48.758,43.788h2.485v2.485h-2.485zM51.242,43.788h2.485v2.485h-2.485zM53.727,43.788h2.485v2.485h-2.485zM61.182,43.788h2.485v2.485h-2.485zM73.606,43.788h2.485v2.485h-2.485zM78.576,43.788h2.485v2.485h-2.485zM81.061,43.788h2.485v2.485h-2.485zM83.545,43.788h2.485v2.485h-2.485zM9.000,46.273h2.485v2.485h-2.485zM11.485,46.273h2.485v2.485h-2.485zM13.970,46.273h2.485v2.485h-2.485zM21.424,46.273h2.485v2.485h-2.485zM28.879,46.273h2.485v2.485h-2.485zM41.303,46.273h2.485v2.485h-2.485zM46.273,46.273h2.485v2.485h-2.485zM56.212,46.273h2.485v2.485h-2.485zM71.121,46.273h2.485v2.485h-2.485zM78.576,46.273h2.485v2.485h-2.485zM81.061,46.273h2.485v2.485h-2.485zM83.545,46.273h2.485v2.485h-2.485zM88.515,46.273h2.485v2.485h-2.485zM11.485,48.758h2.485v2.485h-2.485zM13.970,48.758h2.485v2.485h-2.485zM18.939,48.758h2.485v2.485h-2.485zM21.424,48.758h2.485v2.485h-2.485zM23.909,48.758h2.485v2.485h-2.485zM26.394,48.758h2.485v2.485h-2.485zM28.879,48.758h2.485v2.485h-2.485zM33.848,48.758h2.485v2.485h-2.485zM36.333,48.758h2.485v2.485h-2.485zM41.303,48.758h2.485v2.485h-2.485zM56.212,48.758h2.485v2.485h-2.485zM58.697,48.758h2.485v2.485h-2.485zM63.667,48.758h2.485v2.485h-2.485zM68.636,48.758h2.485v2.485h-2.485zM71.121,48.758h2.485v2.485h-2.485zM73.606,48.758h2.485v2.485h-2.485zM76.091,48.758h2.485v2.485h-2.485zM78.576,48.758h2.485v2.485h-2.485zM9.000,51.242h2.485v2.485h-2.485zM18.939,51.242h2.485v2.485h-2.485zM31.364,51.242h2.485v2.485h-2.485zM43.788,51.242h2.485v2.485h-2.485zM46.273,51.242h2.485v2.485h-2.485zM53.727,51.242h2.485v2.485h-2.485zM56.212,51.242h2.485v2.485h-2.485zM58.697,51.242h2.485v2.485h-2.485zM61.182,51.242h2.485v2.485h-2.485zM63.667,51.242h2.485v2.485h-2.485zM73.606,51.242h2.485v2.485h-2.485zM78.576,51.242h2.485v2.485h-2.485zM83.545,51.242h2.485v2.485h-2.485zM88.515,51.242h2.485v2.485h-2.485zM11.485,53.727h2.485v2.485h-2.485zM13.970,53.727h2.485v2.485h-2.485zM21.424,53.727h2.485v2.485h-2.485zM23.909,53.727h2.485v2.485h-2.485zM26.394,53.727h2.485v2.485h-2.485zM31.364,53.727h2.485v2.485h-2.485zM33.848,53.727h2.485v2.485h-2.485zM36.333,53.727h2.485v2.485h-2.485zM41.303,53.727h2.485v2.485h-2.485zM46.273,53.727h2.485v2.485h-2.485zM56.212,53.727h2.485v2.485h-2.485zM66.152,53.727h2.485v2.485h-2.485zM71.121,53.727h2.485v2.485h-2.485zM73.606,53.727h2.485v2.485h-2.485zM76.091,53.727h2.485v2.485h-2.485zM81.061,53.727h2.485v2.485h-2.485zM83.545,53.727h2.485v2.485h-2.485zM88.515,53.727h2.485v2.485h-2.485zM9.000,56.212h2.485v2.485h-2.485zM16.455,56.212h2.485v2.485h-2.485zM28.879,56.212h2.485v2.485h-2.485zM36.333,56.212h2.485v2.485h-2.485zM38.818,56.212h2.485v2.485h-2.485zM41.303,56.212h2.485v2.485h-2.485zM46.273,56.212h2.485v2.485h-2.485zM51.242,56.212h2.485v2.485h-2.485zM53.727,56.212h2.485v2.485h-2.485zM58.697,56.212h2.485v2.485h-2.485zM66.152,56.212h2.485v2.485h-2.485zM71.121,56.212h2.485v2.485h-2.485zM78.576,56.212h2.485v2.485h-2.485zM81.061,56.212h2.485v2.485h-2.485zM83.545,56.212h2.485v2.485h-2.485zM88.515,56.212h2.485v2.485h-2.485zM9.000,58.697h2.485v2.485h-2.485zM11.485,58.697h2.485v2.485h-2.485zM13.970,58.697h2.485v2.485h-2.485zM16.455,58.697h2.485v2.485h-2.485zM23.909,58.697h2.485v2.485h-2.485zM36.333,58.697h2.485v2.485h-2.485zM46.273,58.697h2.485v2.485h-2.485zM56.212,58.697h2.485v2.485h-2.485zM68.636,58.697h2.485v2.485h-2.485zM76.091,58.697h2.485v2.485h-2.485zM81.061,58.697h2.485v2.485h-2.485zM86.030,58.697h2.485v2.485h-2.485zM9.000,61.182h2.485v2.485h-2.485zM11.485,61.182h2.485v2.485h-2.485zM18.939,61.182h2.485v2.485h-2.485zM28.879,61.182h2.485v2.485h-2.485zM33.848,61.182h2.485v2.485h-2.485zM36.333,61.182h2.485v2.485h-2.485zM38.818,61.182h2.485v2.485h-2.485zM43.788,61.182h2.485v2.485h-2.485zM48.758,61.182h2.485v2.485h-2.485zM51.242,61.182h2.485v2.485h-2.485zM53.727,61.182h2.485v2.485h-2.485zM58.697,61.182h2.485v2.485h-2.485zM66.152,61.182h2.485v2.485h-2.485zM68.636,61.182h2.485v2.485h-2.485zM76.091,61.182h2.485v2.485h-2.485zM78.576,61.182h2.485v2.485h-2.485zM83.545,61.182h2.485v2.485h-2.485zM9.000,63.667h2.485v2.485h-2.485zM13.970,63.667h2.485v2.485h-2.485zM18.939,63.667h2.485v2.485h-2.485zM21.424,63.667h2.485v2.485h-2.485zM23.909,63.667h2.485v2.485h-2.485zM26.394,63.667h2.485v2.485h-2.485zM28.879,63.667h2.485v2.485h-2.485zM31.364,63.667h2.485v2.485h-2.485zM46.273,63.667h2.485v2.485h-2.485zM48.758,63.667h2.485v2.485h-2.485zM51.242,63.667h2.485v2.485h-2.485zM58.697,63.667h2.485v2.485h-2.485zM61.182,63.667h2.485v2.485h-2.485zM63.667,63.667h2.485v2.485h-2.485zM66.152,63.667h2.485v2.485h-2.485zM68.636,63.667h2.485v2.485h-2.485zM71.121,63.667h2.485v2.485h-2.485zM73.606,63.667h2.485v2.485h-2.485zM78.576,63.667h2.485v2.485h-2.485zM86.030,63.667h2.485v2.485h-2.485zM88.515,63.667h2.485v2.485h-2.485zM9.000,66.152h2.485v2.485h-2.485zM16.455,66.152h2.485v2.485h-2.485zM18.939,66.152h2.485v2.485h-2.485zM26.394,66.152h2.485v2.485h-2.485zM31.364,66.152h2.485v2.485h-2.485zM33.848,66.152h2.485v2.485h-2.485zM38.818,66.152h2.485v2.485h-2.485zM48.758,66.152h2.485v2.485h-2.485zM51.242,66.152h2.485v2.485h-2.485zM53.727,66.152h2.485v2.485h-2.485zM66.152,66.152h2.485v2.485h-2.485zM71.121,66.152h2.485v2.485h-2.485zM73.606,66.152h2.485v2.485h-2.485zM78.576,66.152h2.485v2.485h-2.485zM81.061,66.152h2.485v2.485h-2.485zM83.545,66.152h2.485v2.485h-2.485zM86.030,66.152h2.485v2.485h-2.485zM9.000,68.636h2.485v2.485h-2.485zM11.485,68.636h2.485v2.485h-2.485zM13.970,68.636h2.485v2.485h-2.485zM18.939,68.636h2.485v2.485h-2.485zM21.424,68.636h2.485v2.485h-2.485zM23.909,68.636h2.485v2.485h-2.485zM26.394,68.636h2.485v2.485h-2.485zM31.364,68.636h2.485v2.485h-2.485zM33.848,68.636h2.485v2.485h-2.485zM38.818,68.636h2.485v2.485h-2.485zM43.788,68.636h2.485v2.485h-2.485zM46.273,68.636h2.485v2.485h-2.485zM48.758,68.636h2.485v2.485h-2.485zM56.212,68.636h2.485v2.485h-2.485zM58.697,68.636h2.485v2.485h-2.485zM66.152,68.636h2.485v2.485h-2.485zM68.636,68.636h2.485v2.485h-2.485zM71.121,68.636h2.485v2.485h-2.485zM73.606,68.636h2.485v2.485h-2.485zM76.091,68.636h2.485v2.485h-2.485zM78.576,68.636h2.485v2.485h-2.485zM81.061,68.636h2.485v2.485h-2.485zM86.030,68.636h2.485v2.485h-2.485zM88.515,68.636h2.485v2.485h-2.485zM28.879,71.121h2.485v2.485h-2.485zM31.364,71.121h2.485v2.485h-2.485zM33.848,71.121h2.485v2.485h-2.485zM41.303,71.121h2.485v2.485h-2.485zM43.788,71.121h2.485v2.485h-2.485zM46.273,71.121h2.485v2.485h-2.485zM48.758,71.121h2.485v2.485h-2.485zM63.667,71.121h2.485v2.485h-2.485zM68.636,71.121h2.485v2.485h-2.485zM78.576,71.121h2.485v2.485h-2.485zM83.545,71.121h2.485v2.485h-2.485zM86.030,71.121h2.485v2.485h-2.485zM9.000,73.606h2.485v2.485h-2.485zM11.485,73.606h2.485v2.485h-2.485zM13.970,73.606h2.485v2.485h-2.485zM16.455,73.606h2.485v2.485h-2.485zM18.939,73.606h2.485v2.485h-2.485zM21.424,73.606h2.485v2.485h-2.485zM23.909,73.606h2.485v2.485h-2.485zM28.879,73.606h2.485v2.485h-2.485zM33.848,73.606h2.485v2.485h-2.485zM36.333,73.606h2.485v2.485h-2.485zM41.303,73.606h2.485v2.485h-2.485zM43.788,73.606h2.485v2.485h-2.485zM46.273,73.606h2.485v2.485h-2.485zM48.758,73.606h2.485v2.485h-2.485zM53.727,73.606h2.485v2.485h-2.485zM56.212,73.606h2.485v2.485h-2.485zM58.697,73.606h2.485v2.485h-2.485zM61.182,73.606h2.485v2.485h-2.485zM66.152,73.606h2.485v2.485h-2.485zM68.636,73.606h2.485v2.485h-2.485zM73.606,73.606h2.485v2.485h-2.485zM78.576,73.606h2.485v2.485h-2.485zM83.545,73.606h2.485v2.485h-2.485zM9.000,76.091h2.485v2.485h-2.485zM23.909,76.091h2.485v2.485h-2.485zM28.879,76.091h2.485v2.485h-2.485zM31.364,76.091h2.485v2.485h-2.485zM36.333,76.091h2.485v2.485h-2.485zM43.788,76.091h2.485v2.485h-2.485zM46.273,76.091h2.485v2.485h-2.485zM58.697,76.091h2.485v2.485h-2.485zM63.667,76.091h2.485v2.485h-2.485zM66.152,76.091h2.485v2.485h-2.485zM68.636,76.091h2.485v2.485h-2.485zM78.576,76.091h2.485v2.485h-2.485zM81.061,76.091h2.485v2.485h-2.485zM83.545,76.091h2.485v2.485h-2.485zM88.515,76.091h2.485v2.485h-2.485zM9.000,78.576h2.485v2.485h-2.485zM13.970,78.576h2.485v2.485h-2.485zM16.455,78.576h2.485v2.485h-2.485zM18.939,78.576h2.485v2.485h-2.485zM23.909,78.576h2.485v2.485h-2.485zM28.879,78.576h2.485v2.485h-2.485zM31.364,78.576h2.485v2.485h-2.485zM33.848,78.576h2.485v2.485h-2.485zM36.333,78.576h2.485v2.485h-2.485zM43.788,78.576h2.485v2.485h-2.485zM51.242,78.576h2.485v2.485h-2.485zM53.727,78.576h2.485v2.485h-2.485zM56.212,78.576h2.485v2.485h-2.485zM58.697,78.576h2.485v2.485h-2.485zM63.667,78.576h2.485v2.485h-2.485zM66.152,78.576h2.485v2.485h-2.485zM68.636,78.576h2.485v2.485h-2.485zM71.121,78.576h2.485v2.485h-2.485zM73.606,78.576h2.485v2.485h-2.485zM76.091,78.576h2.485v2.485h-2.485zM78.576,78.576h2.485v2.485h-2.485zM88.515,78.576h2.485v2.485h-2.485zM9.000,81.061h2.485v2.485h-2.485zM13.970,81.061h2.485v2.485h-2.485zM16.455,81.061h2.485v2.485h-2.485zM18.939,81.061h2.485v2.485h-2.485zM23.909,81.061h2.485v2.485h-2.485zM28.879,81.061h2.485v2.485h-2.485zM33.848,81.061h2.485v2.485h-2.485zM41.303,81.061h2.485v2.485h-2.485zM68.636,81.061h2.485v2.485h-2.485zM71.121,81.061h2.485v2.485h-2.485zM76.091,81.061h2.485v2.485h-2.485zM86.030,81.061h2.485v2.485h-2.485zM88.515,81.061h2.485v2.485h-2.485zM9.000,83.545h2.485v2.485h-2.485zM13.970,83.545h2.485v2.485h-2.485zM16.455,83.545h2.485v2.485h-2.485zM18.939,83.545h2.485v2.485h-2.485zM23.909,83.545h2.485v2.485h-2.485zM41.303,83.545h2.485v2.485h-2.485zM43.788,83.545h2.485v2.485h-2.485zM48.758,83.545h2.485v2.485h-2.485zM51.242,83.545h2.485v2.485h-2.485zM53.727,83.545h2.485v2.485h-2.485zM56.212,83.545h2.485v2.485h-2.485zM66.152,83.545h2.485v2.485h-2.485zM71.121,83.545h2.485v2.485h-2.485zM76.091,83.545h2.485v2.485h-2.485zM78.576,83.545h2.485v2.485h-2.485zM86.030,83.545h2.485v2.485h-2.485zM88.515,83.545h2.485v2.485h-2.485zM9.000,86.030h2.485v2.485h-2.485zM23.909,86.030h2.485v2.485h-2.485zM31.364,86.030h2.485v2.485h-2.485zM33.848,86.030h2.485v2.485h-2.485zM36.333,86.030h2.485v2.485h-2.485zM38.818,86.030h2.485v2.485h-2.485zM46.273,86.030h2.485v2.485h-2.485zM48.758,86.030h2.485v2.485h-2.485zM58.697,86.030h2.485v2.485h-2.485zM73.606,86.030h2.485v2.485h-2.485zM76.091,86.030h2.485v2.485h-2.485zM78.576,86.030h2.485v2.485h-2.485zM81.061,86.030h2.485v2.485h-2.485zM83.545,86.030h2.485v2.485h-2.485zM86.030,86.030h2.485v2.485h-2.485zM88.515,86.030h2.485v2.485h-2.485zM9.000,88.515h2.485v2.485h-2.485zM11.485,88.515h2.485v2.485h-2.485zM13.970,88.515h2.485v2.485h-2.485zM16.455,88.515h2.485v2.485h-2.485zM18.939,88.515h2.485v2.485h-2.485zM21.424,88.515h2.485v2.485h-2.485zM23.909,88.515h2.485v2.485h-2.485zM28.879,88.515h2.485v2.485h-2.485zM31.364,88.515h2.485v2.485h-2.485zM41.303,88.515h2.485v2.485h-2.485zM43.788,88.515h2.485v2.485h-2.485zM48.758,88.515h2.485v2.485h-2.485zM51.242,88.515h2.485v2.485h-2.485zM53.727,88.515h2.485v2.485h-2.485zM56.212,88.515h2.485v2.485h-2.485zM66.152,88.515h2.485v2.485h-2.485zM68.636,88.515h2.485v2.485h-2.485zM76.091,88.515h2.485v2.485h-2.485zM78.576,88.515h2.485v2.485h-2.485zM81.061,88.515h2.485v2.485h-2.485z" fill="#0B0A0D"/></svg></div>
+  </footer>
+
+</main>
+</body>
+</html>

@@ -50,7 +50,7 @@ Each tier's button reads `stripeLink` from the config:
 
 - **Empty string** → the button becomes *"Join the waitlist"* and scrolls to the
   email form.
-- **A `https://buy.stripe.com/...` URL** → the button becomes *"Begin — $120/mo"*
+- **A `https://buy.stripe.com/...` URL** → the button becomes *"Begin — $55/mo"*
   and goes straight to Stripe Checkout.
 
 So the site is safe to publish before Stripe finishes verifying your account —

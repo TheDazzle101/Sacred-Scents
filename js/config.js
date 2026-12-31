@@ -24,8 +24,8 @@ window.SACRED_CONFIG = {
       id: "monthly-box",
       name: "The Monthly Box",
       candles: 10,
-      price: 120,      // TODO: confirm. Taken from the September 2026 flyer.
-      perCandle: 12,
+      price: 55,       // Launch price through January 15, 2027. $65 from January 16, $75 from February 16 to March 15.
+      perCandle: "5.50",
       blurb: "A candle for every day of the month.",
       features: [
         "10 hand-poured 4 oz candles",

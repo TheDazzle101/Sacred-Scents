@@ -64,7 +64,7 @@ same-day.
 
 | Product name | Price | Billing period |
 |---|---|---|
-| Sacred Scents — The Monthly Box | $120.00 (confirm) | Monthly, recurring |
+| Sacred Scents — The Monthly Box | $55.00 (launch price through January 15, 2027) | Monthly, recurring |
 
 Make sure **Recurring** is selected, not One-off. This is the single most
 common setup mistake.
@@ -90,7 +90,7 @@ tiers: [
 ```
 
 Save, re-deploy, done. **The buttons flip from "Join the waitlist" to
-"Begin — $120/mo" automatically** as soon as a link is present, so you can launch
+"Begin — $55/mo" automatically** as soon as a link is present, so you can launch
 the page before Stripe finishes verifying you and lose nothing.
 
 ### 3e. Turn on the customer portal — do not skip this
@@ -179,19 +179,19 @@ the FAQ, and the shipping copy all update from that one number.
 
 ## Step 8 — The math on $500k/month
 
-Worth knowing precisely what the goal requires. At $120 a month for the box
-(confirm the price first):
+Worth knowing precisely what the goal requires. At $75 a month for the box
+(the last launch price):
 
 ```
-$500,000 ÷ $120  ≈  4,170 active members
+$500,000 ÷ $75  ≈  6,670 active members
 ```
 
-That is the whole target: **about 4,200 people.** Not a mass-market
+That is the whole target: **about 6,700 people.** Not a mass-market
 number — a "fill a mid-size theatre" number. It is reachable.
 
 The thing that will actually decide it is **churn**, not acquisition. At 8%
-monthly churn you lose ~330 members every month and have to replace them before
-you grow at all. At 4% churn you only have to replace ~165.
+monthly churn you lose ~530 members every month and have to replace them before
+you grow at all. At 4% churn you only have to replace ~270.
 
 Which means the highest-leverage work is not ads. It is:
 
